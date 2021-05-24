@@ -1,2 +1,2 @@
-### JRPG Fragments
-Overworld ([Action Sequence Dock](https://github.com/mechPenSketch/Jrpg_Fragment-Overworld-Action_Sequence_Dock) / **Dialogic**)
+<h3 align=center>JRPG Fragments</h3>
+<div align="center">Overworld (<a href="https://github.com/mechPenSketch/Jrpg_Fragment-Overworld-Action_Sequence_Dock/wiki">Action Sequence Dock</a> - <b>Dialogic</b>)</div>
