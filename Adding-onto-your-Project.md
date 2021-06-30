@@ -4,7 +4,7 @@
 
 ## Implementing this Fragment
 
-In general, to make use of this fragment, copy all the folders in this project and paste it on your own project.
+To use of this fragment in your project, copy all the folders in this project and paste it on your project folder.
 
 [Image: Drag n drop folders]
 
