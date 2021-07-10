@@ -36,7 +36,7 @@ Set the Grid Step to the tile size you want to use (for the case of this fragmen
 	<img src="adding_onto/configure_snap.png" alt="Set offset to 16 by 16 and snap step to 32 by 32, then click OK.">
 </p>
 
-There are also values and methods associated with the Overworld that can be accessed by other fragments. To make use of them, a script containing them must be added to the AutoSingleton.
+There are also properties and methods associated with the Overworld that can be accessed by other fragments. To make use of them, a script containing them must be added to the AutoSingleton.
 
 To access AutoSingleton, go to Project > Project Settings > AutoLoad.
 
